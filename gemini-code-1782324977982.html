@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Speaking Part 2 - Masterclass Band 7.0</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- ĐỊNH NGHĨA BIẾN MÀU PASTEL THEO CHỦ ĐỀ CỦA TỪNG TAB --- */
+        :root {
+            --bg-gradient: linear-gradient(-45deg, #FFDEE9, #B5FFFC, #E0C3FC, #8EC5FC);
+            --primary-color: #8854C0;
+            --accent-yellow: #FDCB6E;
+            --accent-green: #00C9A7;
+            --correct-color: #00D26A;
+            --wrong-color: #FF4757;
+            --text-main: #2D3436;
+            --card-bg: rgba(255, 255, 255, 0.95);
+        }
+
+        [data-theme="nhom1"] {
+            --bg-gradient: linear-gradient(-45deg, #8854C0, #E0C3FC, #8EC5FC, #00C9A7);
+            --primary-color: #8854C0;
+        }
+        [data-theme="nhom2"] {
+            --bg-gradient: linear-gradient(-45deg, #FF9A9E, #FECFEF, #FEF7CD, #FFDEE9);
+            --primary-color: #E84393;
+        }
+        [data-theme="nhom3"] {
+            --bg-gradient: linear-gradient(-45deg, #FDCB6E, #FFEAA7, #FFE3E3, #FAB1A0);
+            --primary-color: #D63031;
+        }
+        [data-theme="nhom4"] {
+            --bg-gradient: linear-gradient(-45deg, #00B894, #55E6C1, #81ECEC, #74B9FF);
+            --primary-color: #008763;
+        }
+        [data-theme="nhom5"] {
+            --bg-gradient: linear-gradient(-45deg, #A29BFE, #74B9FF, #E17055, #FFEAA7);
+            --primary-color: #6C5CE7;
+        }
+        [data-theme="nhom6"] {
+            --bg-gradient: linear-gradient(-45deg, #FFEAA7, #A29BFE, #00CECB, #FFED66);
+            --primary-color: #2D3436;
+        }
+        [data-theme="nhom7"] {
+            --bg-gradient: linear-gradient(-45deg, #81ECEC, #74B9FF, #55E6C1, #FFEAA7);
+            --primary-color: #0984E3;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Quicksand', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: var(--bg-gradient);
+            background-size: 400% 400%;
+            animation: gradientMove 14s ease infinite;
+            position: relative;
+            overflow-x: hidden;
+            padding: 20px;
+            color: var(--text-main);
+        }
+
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Lớp phủ hoạ tiết hoa hồng chuyển động lơ lửng tone hồng pastel độc lập */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            opacity: 0.15;
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 120 120'><g fill='%23E84393'><path d='M60 20c-8-12-25-12-30 0-5 10 5 20 15 25-10 5-20 15-15 25 5 12 22 12 30 0 8 12 25 12 30 0 5-10-5-20-15-25 10-5 20-15 15-25-5-12-22-12-30 0z'/><circle cx='60' cy='45' r='10' fill='%23FFF'/></g></svg>");
+            animation: patternFloat 25s linear infinite;
+        }
+
+        @keyframes patternFloat {
+            0% { background-position: 0 0; }
+            100% { background-position: 400px 800px; }
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+            background: rgba(255, 255, 255, 0.85);
+            padding: 12px;
+            border-radius: 20px;
+            border: 3px solid #FFF;
+            box-shadow: 0 6px 0px rgba(0,0,0,0.03);
+        }
+
+        header h5 {
+            font-size: 0.85rem;
+            color: #7f8c8d;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            font-weight: 900;
+        }
+
+        /* --- NAVIGATION TABS --- */
+        .tabs-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 25px;
+            justify-content: center;
+        }
+
+        .tab-btn {
+            background: #FFF;
+            border: 3px solid #E0C3FC;
+            padding: 10px 16px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            border-radius: 15px;
+            cursor: pointer;
+            box-shadow: 0 4px 0px #CBD5E0;
+            transition: all 0.2s ease;
+        }
+
+        .tab-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .tab-btn.active {
+            background: var(--primary-color);
+            color: #FFF;
+            border-color: #FFF;
+            box-shadow: 0 4px 0px rgba(0, 0, 0, 0.15);
+            transform: translateY(2px);
+        }
+
+        .tab-content {
+            display: none;
+            background: var(--card-bg);
+            border-radius: 25px;
+            padding: 30px;
+            border: 5px solid #FFF;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+            margin-bottom: 25px;
+            animation: slideUp 0.3s ease-out;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .intro-box {
+            background: rgba(255, 255, 255, 0.7);
+            border-left: 5px solid var(--primary-color);
+            padding: 12px 18px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            font-size: 1rem;
+            font-weight: 700;
+        }
+
+        /* --- CẤU TRÚC 4 Ô VUÔNG CUE CARD (GRID) --- */
+        .cue-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .cue-box {
+            background: #FFF;
+            border: 3px solid #E0C3FC;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 6px 0px rgba(0,0,0,0.02);
+            transition: transform 0.2s;
+        }
+
+        .cue-box:hover {
+            transform: scale(1.02);
+        }
+
+        .cue-box h3 {
+            font-size: 1.05rem;
+            color: var(--primary-color);
+            margin-bottom: 12px;
+            border-bottom: 2px dashed #E0C3FC;
+            padding-bottom: 6px;
+            font-weight: 900;
+        }
+
+        .cue-box ul {
+            list-style-type: none;
+        }
+
+        .cue-box li {
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 8px;
+            color: #34495E;
+            position: relative;
+            padding-left: 18px;
+        }
+
+        .cue-box li::before {
+            content: "⭐";
+            position: absolute;
+            left: 0;
+            top: 2px;
+            font-size: 0.8rem;
+        }
+
+        /* --- BÀI MẪU & TỪ VỰNG HIGHLIGHT --- */
+        .sample-section {
+            background: #FFF;
+            padding: 25px;
+            border-radius: 20px;
+            border: 2px solid #E5E7EB;
+            margin-top: 20px;
+        }
+
+        .sample-section h2 {
+            color: var(--primary-color);
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            font-weight: 900;
+        }
+
+        .speech-text {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: #2C3E50;
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+
+        .speech-text span {
+            background-color: #FFF2CC;
+            border-bottom: 2px solid #F1C40F;
+            font-weight: 700;
+            padding: 0 4px;
+        }
+
+        .vocab-box {
+            background: #F4F6F7;
+            border: 2px dashed #BDC3C7;
+            padding: 15px;
+            border-radius: 12px;
+        }
+
+        .vocab-box h4 {
+            color: #2C3E50;
+            margin-bottom: 10px;
+            font-size: 1rem;
+        }
+
+        .vocab-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 8px;
+            list-style: none;
+        }
+
+        .vocab-list li {
+            font-size: 0.95rem;
+            color: #566573;
+        }
+
+        .vocab-list strong {
+            background: #34495E;
+            color: #FFF;
+            padding: 2px 6px;
+            border-radius: 5px;
+            font-size: 0.85rem;
+            margin-right: 5px;
+        }
+
+        /* --- POP QUIZ TƯƠNG TÁC GAMIFICATION --- */
+        .quiz-container {
+            background: #FFF;
+            border: 3px solid var(--primary-color);
+            padding: 25px;
+            border-radius: 20px;
+            margin-top: 30px;
+            box-shadow: 0 8px 0px rgba(0,0,0,0.05);
+        }
+
+        .quiz-title {
+            font-size: 1.3rem;
+            color: var(--primary-color);
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .question-card {
+            display: none;
+        }
+
+        .question-card.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+        .question-text {
+            font-size: 1.05rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .options-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+
+        .option-btn {
+            background: #FFF;
+            border: 2px solid #BDC3C7;
+            padding: 12px;
+            font-size: 0.95rem;
+            font-weight: 700;
+            border-radius: 15px;
+            cursor: pointer;
+            box-shadow: 0 4px 0px #BDC3C7;
+            text-align: left;
+            transition: all 0.1s;
+        }
+
+        .option-btn:hover {
+            transform: scale(1.01) translateY(-1px);
+            border-color: var(--primary-color);
+        }
+
+        .option-btn.correct {
+            background-color: var(--correct-color) !important;
+            color: white !important;
+            box-shadow: 0 2px 0px #00A854 !important;
+            border-color: #FFF !important;
+        }
+
+        .option-btn.wrong {
+            background-color: var(--wrong-color) !important;
+            color: white !important;
+            box-shadow: 0 2px 0px #C0392B !important;
+            border-color: #FFF !important;
+            animation: shake 0.3s ease;
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-6px); }
+            75% { transform: translateX(6px); }
+        }
+
+        .feedback {
+            text-align: center;
+            font-weight: 700;
+            margin: 12px 0;
+            min-height: 20px;
+        }
+
+        .quiz-nav-btns {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-quiz-btn {
+            background: var(--accent-yellow);
+            border: none;
+            padding: 10px 20px;
+            font-weight: 800;
+            font-size: 0.95rem;
+            border-radius: 12px;
+            cursor: pointer;
+            box-shadow: 0 4px 0px #D6A217;
+        }
+
+        #confetti-canvas {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none; z-index: 999;
+        }
+
+        @media(max-width: 768px) {
+            .cue-grid, .options-grid { grid-template-columns: 1fr; }
+            header h1 { font-size: 1.4rem; }
+            .tab-content { padding: 15px; }
+        }
+    </style>
+</head>
+<body data-theme="nhom1">
+
+    <canvas id="confetti-canvas"></canvas>
+
+    <div class="container">
+        <header>
+            <h5>Giáo viên tạo: Ms Lê Hằng English</h5>
+            <h1>IELTS Speaking Part 2 Masterclass - Band 7.0</h1>
+        </header>
+
+        <div class="tabs-nav">
+            <button class="tab-btn active" onclick="switchTab(event, 'nhom1')">1. Digital Media</button>
+            <button class="tab-btn" onclick="switchTab(event, 'nhom2')">2. Sentimental</button>
+            <button class="tab-btn" onclick="switchTab(event, 'nhom3')">3. Food & Culinary</button>
+            <button class="tab-btn" onclick="switchTab(event, 'nhom4')">4. Laws & Regulations</button>
+            <button class="tab-btn" onclick="switchTab(event, 'nhom5')">5. Events & Experience</button>
+            <button class="tab-btn" onclick="switchTab(event, 'nhom6')">6. Goals & Decisions</button>
+            <button class="tab-btn" onclick="switchTab(event, 'nhom7')">7. Work & Jobs</button>
+        </div>
+
+        <div id="nhom1" class="tab-content active">
+            <div class="intro-box">🎯 ĐỀ TÀI: Piece of technology, Program/App, Interesting video/TV program</div>
+            <div class="cue-grid">
+                <div class="cue-box">
+                    <h3>1. What it is / Looks like</h3>
+                    <ul>
+                        <li>An iPad Pro (a smart tablet)</li>
+                        <li>Sleek, lightweight, portable</li>
+                        <li>A giant screen with a bright display</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>2. How you know about it</h3>
+                    <ul>
+                        <li>Saw it on a Vietnamese tech channel (Schannel)</li>
+                        <li>Recommended by school friends</li>
+                        <li>Trendy among students in Vietnam</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>3. What features / Use it for</h3>
+                    <ul>
+                        <li>Attend online classes on Zoom</li>
+                        <li>Watch educational videos on YouTube</li>
+                        <li>Take notes quickly with an Apple Pencil</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>4. Why you want to own it</h3>
+                    <ul>
+                        <li>A useful tool for self-study</li>
+                        <li>Helps me study anytime, anywhere</li>
+                        <li>A great investment for my education</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="sample-section">
+                <h2>Sample Answer (Band 7.0)</h2>
+                <p class="speech-text">
+                    "Today, I would like to talk about a piece of technology that I really want to own, which is an iPad Pro. It is a <span>high-tech tablet</span> developed by Apple, and it has a very <span>sleek and modern design</span>. It is super lightweight, so it can easily fit into my backpack whenever I go to school or a coffee shop. I first <span>came across</span> this device last year while watching a review video on a popular Vietnamese tech channel called Schannel. The reviewer praised its features so much that it immediately <span>caught my attention</span>. There are two main things I want to use this tablet for. First, it is an amazing tool for my studies. In Vietnam, high school students have to read a lot of documents, so having a large screen to read e-books and <span>attend online classes</span> would be incredibly convenient. Second, during my downtime, I can use it to watch English programs on Netflix to improve my listening skills. I think this tablet is <span>an absolute game-changer</span> for students. It is not just an expensive toy, but a very <span>useful tool</span> that can help me study more effectively."
+                </p>
+                <div class="vocab-box">
+                    <h4>Key Vocabulary:</h4>
+                    <ul class="vocab-list">
+                        <li><strong>High-tech tablet:</strong> Máy tính bảng công nghệ cao</li>
+                        <li><strong>Sleek and modern design:</strong> Thiết kế mượt mà và hiện đại</li>
+                        <li><strong>Came across:</strong> Tình cờ nhìn thấy / bắt gặp</li>
+                        <li><strong>Caught my attention:</strong> Thu hút sự chú ý của tôi</li>
+                        <li><strong>An absolute game-changer:</strong> Một thứ thay đổi hoàn toàn cục diện</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div id="nhom2" class="tab-content">
+            <div class="intro-box">🎯 ĐỀ TÀI: Item spent more than expected, Kept in family a long time, Story/book with animals</div>
+            <div class="cue-grid">
+                <div class="cue-box">
+                    <h3>1. What it is / Looks like</h3>
+                    <ul>
+                        <li>An old leather book about wildlife</li>
+                        <li>Yellow pages, weathered look</li>
+                        <li>Beautiful hand-drawn animal pictures</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>2. How long it has been kept</h3>
+                    <ul>
+                        <li>Belonged to my great-grandfather</li>
+                        <li>Kept in the family for decades</li>
+                        <li>Passed down carefully to my father</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>3. Why you spent money on it</h3>
+                    <ul>
+                        <li>The book cover was falling apart</li>
+                        <li>Took it to a restorer in Hanoi</li>
+                        <li>Cost way more than expected</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>4. Why it is important to you</h3>
+                    <ul>
+                        <li>Holds deep sentimental value</li>
+                        <li>Reminds me of my childhood days</li>
+                        <li>Connects me to my ancestors</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="sample-section">
+                <h2>Sample Answer (Band 7.0)</h2>
+                <p class="speech-text">
+                    "I want to share a story about a <span>family heirloom</span> that means a lot to me. It is an old, leather-bound book about wildlife, filled with beautiful animal drawings. This book has been <span>kept in my family for decades</span>. It originally belonged to my great-grandfather, who was a teacher in Vietnam. It has truly <span>stood the test of time</span>, although the pages have turned yellow. When I was small, I loved to <span>immerse myself in</span> its stories every weekend. Recently, because the cover was completely damaged, I decided to fix it. To be honest, the restoration <span>cost an arm and a leg</span>, which was way more than I expected to spend. However, I believe it was worth it. This book is of <span>paramount importance</span> to me because it <span>evokes a sense of nostalgia</span> and connects me to my roots."
+                </p>
+                <div class="vocab-box">
+                    <h4>Key Vocabulary:</h4>
+                    <ul class="vocab-list">
+                        <li><strong>Family heirloom:</strong> Vật gia bảo quý giá</li>
+                        <li><strong>Stood the test of time:</strong> Trường tồn với thời gian</li>
+                        <li><strong>Immerse myself in:</strong> Chìm đắm vào việc gì</li>
+                        <li><strong>Cost an arm and a leg:</strong> Tốn rất nhiều tiền</li>
+                        <li><strong>Evoke a sense of nostalgia:</strong> Gợi lại kỷ niệm xưa</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div id="nhom3" class="tab-content">
+            <div class="intro-box">🎯 ĐỀ TÀI: Food eaten on special occasions, A special cake you received from others</div>
+            <div class="cue-grid">
+                <div class="cue-box">
+                    <h3>1. What it is / Looks like</h3>
+                    <ul>
+                        <li>A custom-made layered birthday cake</li>
+                        <li>Three tiers with blue icing sugar</li>
+                        <li>Intricate and beautiful flower patterns</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>2. When & from whom you got it</h3>
+                    <ul>
+                        <li>Received on my 18th birthday party</li>
+                        <li>A surprise gift from my high school friends</li>
+                        <li>Brought out when the lights went off</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>3. What it tasted like</h3>
+                    <ul>
+                        <li>Rich chocolate and vanilla cream</li>
+                        <li>Soft, melt-in-the-mouth texture</li>
+                        <li>Not overly sweet, very delicious</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>4. Why it was special</h3>
+                    <ul>
+                        <li>Symbolized a strong bond of friendship</li>
+                        <li>Made my birthday unforgettable</li>
+                        <li>Showed how much my friends cared</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="sample-section">
+                <h2>Sample Answer (Band 7.0)</h2>
+                <p class="speech-text">
+                    "I would like to tell you about a special birthday cake that I received on my 18th birthday. It was a <span>visually stunning</span> cake made by a famous local bakery in my neighborhood. My closest friends secretly ordered it for my party. When they brought it out with glowing candles, it totally <span>caught me off guard</span>, and I was deeply moved. It was a <span>milestone event</span> for me, as turning 18 is very important in Vietnam. When we cut the cake, it tasted absolutely amazing. It had a rich chocolate flavor with a <span>melt-in-the-mouth texture</span> that <span>tantalized my taste buds</span>. We shared it with everyone at the party. This cake <span>holds a special place in my heart</span> because it reminds me of my friends' kindness and our beautiful bond."
+                </p>
+                <div class="vocab-box">
+                    <h4>Key Vocabulary:</h4>
+                    <ul class="vocab-list">
+                        <li><strong>Visually stunning:</strong> Đẹp mắt, ấn tượng</li>
+                        <li><strong>Caught me off guard:</strong> Làm tôi bất ngờ, không kịp chuẩn bị</li>
+                        <li><strong>Milestone event:</strong> Sự kiện cột mốc quan trọng</li>
+                        <li><strong>Tantalize my taste buds:</strong> Kích thích vị giác, ngon miệng</li>
+                        <li><strong>Hold a special place in my heart:</strong> Giữ một vị trí đặc biệt trong tim</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div id="nhom4" class="tab-content">
+            <div class="intro-box">🎯 ĐỀ TÀI: Environmental law, Law on environmental protection, New law you want to introduce</div>
+            <div class="cue-grid">
+                <div class="cue-box">
+                    <h3>1. What the law is about</h3>
+                    <ul>
+                        <li>A strict ban on single-use plastics</li>
+                        <li>Applies to local markets and cafes</li>
+                        <li>Encourages paper bags and bamboo straws</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>2. Why it is highly needed</h3>
+                    <ul>
+                        <li>Plastic pollution in Vietnam is worsening</li>
+                        <li>Canals and streets are full of plastic waste</li>
+                        <li>Protects our landscapes and nature</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>3. What penalties to include</h3>
+                    <ul>
+                        <li>Impose heavy fines on shops that violate</li>
+                        <li>Strict enforcement by green police</li>
+                        <li>Rewards for eco-friendly businesses</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>4. How you feel about it</h3>
+                    <ul>
+                        <li>A necessary step for our future</li>
+                        <li>Helps foster a green lifestyle</li>
+                        <li>Will improve the health of citizens</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="sample-section">
+                <h2>Sample Answer (Band 7.0)</h2>
+                <p class="speech-text">
+                    "Today, I want to discuss a new <span>legislation</span> that I think Vietnam should introduce: a ban on <span>single-use plastics</span> in all shops and supermarkets. Currently, plastic pollution in our big cities like Hanoi and Ho Chi Minh City has reached a crisis point. If this law is passed, businesses will have to use paper or bamboo alternatives. To make it work, the government must <span>impose hefty fines on</span> anyone who breaks the rule, along with <span>strict enforcement</span>. In my opinion, this law is definitely a <span>step in the right direction</span> to protect our environment. It will help <span>foster a green lifestyle</span> and make our country cleaner and more beautiful for our children."
+                </p>
+                <div class="vocab-box">
+                    <h4>Key Vocabulary:</h4>
+                    <ul class="vocab-list">
+                        <li><strong>Legislation:</strong> Luật pháp / Điều luật</li>
+                        <li><strong>Single-use plastics:</strong> Nhựa dùng một lần</li>
+                        <li><strong>Impose hefty fines on:</strong> Áp dụng mức phạt tiền nặng</li>
+                        <li><strong>Strict enforcement:</strong> Thực thi một cách nghiêm túc</li>
+                        <li><strong>Step in the right direction:</strong> Bước đi đúng hướng</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div id="nhom5" class="tab-content">
+            <div class="intro-box">🎯 ĐỀ TÀI: Event with bad music, Plan changed recently, Friend learned without teacher, Celeb Ad</div>
+            <div class="cue-grid">
+                <div class="cue-box">
+                    <h3>1. What the plan was</h3>
+                    <ul>
+                        <li>Go to an outdoor music show in Hanoi</li>
+                        <li>Saw it on a cool celebrity advertisement</li>
+                        <li>Had tickets booked weeks in advance</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>2. How the plan changed</h3>
+                    <ul>
+                        <li>A sudden downpour hit the city</li>
+                        <li>The concert was postponed immediately</li>
+                        <li>Sheltered in a small coffee shop instead</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>3. What happened next (Bad music)</h3>
+                    <ul>
+                        <li>The cafe band was playing terribly</li>
+                        <li>The singer was totally out of tune</li>
+                        <li>My friend decided to go up and play</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>4. The self-taught friend</h3>
+                    <ul>
+                        <li>He played the guitar beautifully</li>
+                        <li>Learned everything by himself on YouTube</li>
+                        <li>Saved our night completely</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="sample-section">
+                <h2>Sample Answer (Band 7.0)</h2>
+                <p class="speech-text">
+                    "I want to tell you about a time when an unexpected change of plans led to a great night. A few months ago, my friend and I planned to see a music show because of a <span>celebrity endorsement</span> advertisement. However, a <span>sudden downpour</span> ruined everything, forcing us to choose an <span>alternative plan</span>. We went into a nearby cafe, but to our disappointment, the live band was delivering a <span>dreadful live performance</span>—the music was really bad. Suddenly, my friend decided to <span>steal the spotlight</span>. He went on stage and played the guitar flawlessly. I was shocked because he is a completely <span>self-taught musician</span> who learned everything on YouTube. The whole cafe cheered for him. It was truly a <span>blessing in disguise</span>, and I was completely <span>blown away by</span> his talent."
+                </p>
+                <div class="vocab-box">
+                    <h4>Key Vocabulary:</h4>
+                    <ul class="vocab-list">
+                        <li><strong>Celebrity endorsement:</strong> Quảng cáo có người nổi tiếng</li>
+                        <li><strong>Sudden downpour:</strong> Cơn mưa rào đột ngột</li>
+                        <li><strong>Dreadful live performance:</strong> Buổi biểu diễn trực tiếp tệ hại</li>
+                        <li><strong>Steal the spotlight:</strong> Chiếm lấy sự chú ý / tỏa sáng</li>
+                        <li><strong>Blessing in disguise:</strong> Trong cái rủi có cái may</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div id="nhom6" class="tab-content">
+            <div class="intro-box">🎯 ĐỀ TÀI: Long-term goal/ambition, Important decision you made</div>
+            <div class="cue-grid">
+                <div class="cue-box">
+                    <h3>1. What the goal/decision is</h3>
+                    <ul>
+                        <li>Study Sustainable Business Development</li>
+                        <li>Build a career path in green startups</li>
+                        <li>A major pivot from my old plans</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>2. When you made this choice</h3>
+                    <ul>
+                        <li>During my final year of high school</li>
+                        <li>After joining a local youth environment club</li>
+                        <li>Realized my true passion in life</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>3. What you need to do</h3>
+                    <ul>
+                        <li>Pass the university entrance exam well</li>
+                        <li>Acquire specialized skills and English</li>
+                        <li>Work hard through a steep learning curve</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>4. Why it is highly important</h3>
+                    <ul>
+                        <li>Gives my daily life a clear sense of purpose</li>
+                        <li>Paves the way for a stable job later</li>
+                        <li>Helps me contribute back to Vietnam</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="sample-section">
+                <h2>Sample Answer (Band 7.0)</h2>
+                <p class="speech-text">
+                    "I would like to talk about a <span>pivotal decision</span> that has now become my biggest long-term ambition. It is the decision to study environmental business. This was a <span>defining moment</span> for me. Last year, after joining an environmental campaign, the sad reality of waste <span>spurred me to action</span>. I developed an <span>ambition to</span> open a green shop in Vietnam in the future. To achieve this goal, I need to <span>acquire specialized knowledge</span> about business management. It is definitely a <span>steep learning curve</span> because I have to learn everything from scratch. However, this goal <span>gives me a sense of purpose</span> every single day and will <span>pave the way for</span> a meaningful future career."
+                </p>
+                <div class="vocab-box">
+                    <h4>Key Vocabulary:</h4>
+                    <ul class="vocab-list">
+                        <li><strong>Pivotal decision:</strong> Quyết định mang tính bước ngoặt</li>
+                        <li><strong>Defining moment:</strong> Khoảnh khắc định hình cuộc đời</li>
+                        <li><strong>Spur someone to action:</strong> Thúc đẩy ai đó hành động</li>
+                        <li><strong>Steep learning curve:</strong> Quá trình học hỏi nhiều thử thách</li>
+                        <li><strong>Pave the way for:</strong> Mở đường cho điều gì tốt đẹp</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div id="nhom7" class="tab-content">
+            <div class="intro-box">🎯 ĐỀ TÀI: Short-term job in a foreign country, A perfect job you want to have</div>
+            <div class="cue-grid">
+                <div class="cue-box">
+                    <h3>1. What the dream job is</h3>
+                    <ul>
+                        <li>An Eco-tourism Guide / Coordinator</li>
+                        <li>Organizing eco-tours for foreigners</li>
+                        <li>Promoting green travel in Vietnam</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>2. Where it is / Working time</h3>
+                    <ul>
+                        <li>A 6-month short-term gig in New Zealand</li>
+                        <li>Working closely with nature and wildlife</li>
+                        <li>Living in a friendly local community</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>3. What skills you need</h3>
+                    <ul>
+                        <li>Strong communication credentials</li>
+                        <li>Ability to think on your feet in forests</li>
+                        <li>Good team-working skills</li>
+                    </ul>
+                </div>
+                <div class="cue-box">
+                    <h3>4. Why it is perfect for you</h3>
+                    <ul>
+                        <li>Combines passion for English & travel</li>
+                        <li>Helps broaden my horizons greatly</li>
+                        <li>A truly rewarding career path</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="sample-section">
+                <h2>Sample Answer (Band 7.0)</h2>
+                <p class="speech-text">
+                    "I want to describe my <span>dream occupation</span>, which I hope to experience through a <span>short-term stint</span> abroad. That job is an Eco-tourism Guide in New Zealand. New Zealand is famous for its beautiful landscapes, so working there means I can live <span>in the heart of nature</span>. In this job, I would guide tourists and teach them about nature conservation. This job requires <span>strong communication credentials</span> to talk to people from different countries, and the ability to <span>think on one’s feet</span> if a problem happens outdoors. I love this job because it allows me to <span>immerse myself in a foreign culture</span>, <span>broaden my horizons</span>, and build a truly <span>rewarding career path</span>."
+                </p>
+                <div class="vocab-box">
+                    <h4>Key Vocabulary:</h4>
+                    <ul class="vocab-list">
+                        <li><strong>Dream occupation:</strong> Công việc mơ ước</li>
+                        <li><strong>Short-term stint:</strong> Công việc ngắn hạn / thời vụ</li>
+                        <li><strong>In the heart of nature:</strong> Giữa lòng thiên nhiên</li>
+                        <li><strong>Think on one's feet:</strong> Phản xạ và ứng biến nhanh chóng</li>
+                        <li><strong>Broaden one's horizons:</strong> Mở rộng tầm mắt / kiến thức</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="quiz-container">
+            <div class="quiz-title">✨ Vocabulary Pop Quiz! ✨</div>
+            <div id="quiz-wrapper"></div>
+            <div class="feedback" id="quiz-feedback"></div>
+            <div class="quiz-nav-btns">
+                <span id="quiz-progress" style="font-weight: 700; color: #7f8c8d;">Question 1/5</span>
+                <button class="nav-quiz-btn" onclick="nextQuestion()">Next ➔</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        /* --- CHUYỂN TÁC VÀ ĐỔI THEME MÀU SẮC NỀN THEO NỘI DUNG --- */
+        function switchTab(event, tabId) {
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            
+            event.target.classList.add('active');
+            document.getElementById(tabId).classList.add('active');
+            document.body.setAttribute('data-theme', tabId);
+        }
+
+        /* --- DỮ LIỆU ĐỀ THI TỪ VỰNG TRẮC NGHIỆM TỰ ĐỘNG --- */
+        const originalQuestions = [
+            {
+                q: "Nghĩa của cụm từ 'Came across' dùng trong bài mẫu Nhóm 1 là gì?",
+                options: ["Vô tình bắt gặp", "Đi mua sắm", "Làm mất đồ", "Sửa chữa đồ công nghệ"],
+                correct: "Vô tình bắt gặp"
+            },
+            {
+                q: "Thành ngữ 'Cost an arm and a leg' biểu thị ý nghĩa nào?",
+                options: ["Rất rẻ tiền", "Rất đắt đỏ, tốn kém", "Hàng tặng miễn phí", "Đồ vật đã cũ kỹ"],
+                correct: "Rất đắt đỏ, tốn kém"
+            },
+            {
+                q: "Điền từ thích hợp: 'Winning the prize was a milestone ______ in my student life.'",
+                options: ["event", "toy", "scenery", "law"],
+                correct: "event"
+            },
+            {
+                q: "Cụm từ 'In the heart of nature' có nghĩa là gì?",
+                options: ["Ở trung tâm thành phố", "Giữa lòng thiên nhiên hoang dã", "Trong một nhà máy lớn", "Tại lớp học tiếng Anh"],
+                correct: "Giữa lòng thiên nhiên hoang dã"
+            },
+            {
+                q: "Cụm từ 'Think on one's feet' nghĩa là gì?",
+                options: ["Đứng lên để suy nghĩ", "Đi bộ tập thể dục", "Phản xạ và đưa ra quyết định nhanh chóng", "Lười suy nghĩ bài tập"],
+                correct: "Phản xạ và đưa ra quyết định nhanh chóng"
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        let processedQuestions = [];
+
+        function shuffleArray(array) {
+            for (let i = array.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [array[i], array[j]] = [array[j], array[i]];
+            }
+            return array;
+        }
+
+        function initQuiz() {
+            currentQuestionIndex = 0;
+            processedQuestions = originalQuestions.map(item => {
+                let clonedOptions = [...item.options];
+                return { q: item.q, options: shuffleArray(clonedOptions), correct: item.correct }
+            });
+            shuffleArray(processedQuestions);
+            renderQuiz();
+        }
+
+        function renderQuiz() {
+            const wrapper = document.getElementById('quiz-wrapper');
+            wrapper.innerHTML = '';
+
+            processedQuestions.forEach((item, index) => {
+                const card = document.createElement('div');
+                card.className = `question-card ${index === currentQuestionIndex ? 'active' : ''}`;
+                card.id = `q-card-${index}`;
+
+                const qText = document.createElement('div');
+                qText.className = 'question-text';
+                qText.innerText = `Câu ${index + 1}: ${item.q}`;
+                card.appendChild(qText);
+
+                const grid = document.createElement('div');
+                grid.className = 'options-grid';
+
+                item.options.forEach(opt => {
+                    const btn = document.createElement('button');
+                    btn.className = 'option-btn';
+                    btn.innerText = opt;
+                    btn.onclick = () => checkAnswer(btn, opt, item.correct);
+                    grid.appendChild(btn);
+                });
+
+                card.appendChild(grid);
+                wrapper.appendChild(card);
+            });
+
+            document.getElementById('quiz-progress').innerText = `Question ${currentQuestionIndex + 1}/${processedQuestions.length}`;
+            document.getElementById('quiz-feedback').innerText = '';
+        }
+
+        /* --- TỰ ĐỘNG SINH ÂM THANH QUA WEB AUDIO API KHÔNG DÙNG LINK NGOÀI --- */
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+
+        function playSound(type) {
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.connect(gain); gain.connect(audioCtx.destination);
+
+            if (type === 'correct') {
+                osc.type = 'triangle';
+                osc.frequency.setValueAtTime(523.25, audioCtx.currentTime); // C5
+                osc.frequency.setValueAtTime(659.25, audioCtx.currentTime + 0.1); // E5
+                gain.gain.setValueAtTime(0.2, audioCtx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.35);
+                osc.start(); osc.stop(audioCtx.currentTime + 0.35);
+            } else {
+                osc.type = 'sawtooth';
+                osc.frequency.setValueAtTime(293.66, audioCtx.currentTime); // D4
+                osc.frequency.linearRampToValueAtTime(220, audioCtx.currentTime + 0.25); // A3
+                gain.gain.setValueAtTime(0.15, audioCtx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.3);
+                osc.start(); osc.stop(audioCtx.currentTime + 0.3);
+            }
+        }
+
+        function checkAnswer(selectedBtn, selectedOpt, correctOpt) {
+            const currentCard = document.getElementById(`q-card-${currentQuestionIndex}`);
+            const buttons = currentCard.querySelectorAll('.option-btn');
+            buttons.forEach(btn => btn.disabled = true);
+
+            const feedbackEl = document.getElementById('quiz-feedback');
+
+            if (selectedOpt === correctOpt) {
+                selectedBtn.classList.add('correct');
+                feedbackEl.style.color = 'var(--correct-color)';
+                feedbackEl.innerText = "🎉 Tuyệt vời! Bạn trả lời đúng rồi! (Correct)";
+                playSound('correct');
+                startConfetti();
+            } else {
+                selectedBtn.classList.add('wrong');
+                feedbackEl.style.color = 'var(--wrong-color)';
+                feedbackEl.innerText = "❌ Oh no! Chưa đúng rồi, cố gắng lên nhé!";
+                playSound('wrong');
+                buttons.forEach(btn => {
+                    if (btn.innerText === correctOpt) btn.classList.add('correct');
+                });
+            }
+        }
+
+        function nextQuestion() {
+            if (currentQuestionIndex < processedQuestions.length - 1) {
+                currentQuestionIndex++;
+                renderQuiz();
+            } else {
+                alert("Chúc mừng con đã hoàn thành bài Test từ vựng! Hệ thống sẽ xáo trộn lại câu hỏi mới.");
+                initQuiz();
+            }
+        }
+
+        /* --- HIỆU ỨNG CANVAS CONFETTI PHÁO GIẤY VUI NHỘN --- */
+        const canvas = document.getElementById('confetti-canvas');
+        const ctx = canvas.getContext('2d');
+        let confettiPieces = [];
+        let confettiAnimationId = null;
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        function startConfetti() {
+            confettiPieces = [];
+            const colors = ['#FF4757', '#2ED573', '#1E90FF', '#FFA502', '#9B59B6'];
+            for (let i = 0; i < 70; i++) {
+                confettiPieces.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height - canvas.height,
+                    size: Math.random() * 7 + 5,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    speed: Math.random() * 4 + 3
+                });
+            }
+            if(confettiAnimationId) cancelAnimationFrame(confettiAnimationId);
+            animateConfetti();
+        }
+
+        function animateConfetti() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            let alive = false;
+            confettiPieces.forEach(p => {
+                if (p.y < canvas.height) {
+                    alive = true;
+                    p.y += p.speed;
+                    p.x += Math.sin(p.y / 25);
+                    ctx.fillStyle = p.color;
+                    ctx.fillRect(p.x, p.y, p.size, p.size);
+                }
+            });
+            if (alive) confettiAnimationId = requestAnimationFrame(animateConfetti);
+        }
+
+        window.onload = function() { initQuiz(); };
+    </script>
+</body>
+</html>
